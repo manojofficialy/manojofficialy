@@ -173,5 +173,5 @@ module.exports = {
     ['connect', '06', 'Say hello', 'Open to work'],
   ],
 
-  footer: { line: 'Thanks for stopping by.', small: 'Open to full-time roles · Coimbatore, India' },
+  footer: { line: 'Thanks for stopping by.', small: 'Open to full-time roles · Coimbatore, India', copyright: '© 2026 Manoj Kumar · All rights reserved' },
 };
