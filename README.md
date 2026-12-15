@@ -62,4 +62,4 @@
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/footer.svg?v=7e02ae6d"/><img src="assets/dark/footer.svg?v=fd57d0ae" width="100%" alt="Thanks for stopping by."/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/footer.svg?v=34a9185c"/><img src="assets/dark/footer.svg?v=71b6590f" width="100%" alt="Thanks for stopping by."/></picture>

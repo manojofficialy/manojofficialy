@@ -381,13 +381,14 @@ function linkCard(t, l) {
 
 // ── 10. footer ──────────────────────────────────────────────
 function footer(t) {
-  const W = 1200, H = 190, cx = W / 2;
+  const W = 1200, H = 214, cx = W / 2;
   const wave = ph => { let d = ''; for (let x = 0; x <= 600; x += 10) d += `${x ? 'L' : 'M'}${300 + x} ${r(160 + Math.sin(x / 600 * Math.PI * 4 + ph) * 6 * Math.sin(x / 600 * Math.PI))}`; return d; };
   const body = `
   <text class="se" x="${cx}" y="88" font-size="58" font-style="italic" fill="${t.head ?? t.text}" text-anchor="middle">${esc(P.footer.line)}</text>
   <text class="mo" x="${cx}" y="126" font-size="10.5" letter-spacing="2.4" fill="${t.dim}" text-anchor="middle">${esc(P.footer.small.toUpperCase())}</text>
   <path d="${wave(0)}" stroke="${t.accent}" stroke-width="1.5" fill="none" stroke-opacity=".8"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="${[0, 1, 2, 3, 4].map(k => wave(k * Math.PI / 2)).join(';')}"/></path>
-  <path d="M120 160H290M910 160H1080" stroke="${t.line}"/>`;
+  <path d="M120 160H290M910 160H1080" stroke="${t.line}"/>
+  <text class="mo" x="${cx}" y="200" font-size="9.5" letter-spacing="1.6" fill="${t.dim}" text-anchor="middle">${esc(P.footer.copyright)}</text>`;
   return svg({ w: W, h: H, title: P.footer.line, fonts: ['serifI', 'mono'], body });
 }
 

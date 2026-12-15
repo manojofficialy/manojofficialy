@@ -1,0 +1,32 @@
+Copyright (c) 2026 Manoj Kumar. All rights reserved.
+
+This repository is my personal GitHub profile. Unless a section below says
+otherwise, everything in it is my own work and is not licensed for reuse:
+the README, the generated images in assets/, the scripts in scripts/, my
+photograph, and the written text about me, my experience and my projects.
+
+You are welcome to view it and to link to it. Please do not copy, republish
+or adapt it, in whole or in part, as your own profile or elsewhere, without
+my written permission. To ask, write to manojofficialy@gmail.com.
+
+-------------------------------------------------------------------------------
+Third-party material (these keep their own licences)
+-------------------------------------------------------------------------------
+
+Fonts in scripts/fonts/, also embedded in the SVG files in assets/, are used
+under the SIL Open Font License, Version 1.1
+(https://openfontlicense.org/open-font-license-official-text/):
+
+  - Instrument Serif: Copyright 2022 The Instrument Serif Project Authors
+    (https://github.com/Instrument/instrument-serif)
+  - Inter: Copyright 2020 The Inter Project Authors
+    (https://github.com/rsms/inter)
+  - JetBrains Mono: Copyright 2020 The JetBrains Mono Project Authors
+    (https://github.com/JetBrains/JetBrainsMono)
+
+Technology icons in scripts/icons.json come from Simple Icons
+(https://simpleicons.org) and are released under CC0 1.0. Brand names and
+logos belong to their respective owners.
+
+The animated cat in scripts/activity.gif is not my work and is not covered by
+the copyright statement above.
