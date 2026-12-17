@@ -21,7 +21,8 @@ module.exports = {
     ],
     footer: ['Web dev intern @ Aviontive', '10+ projects shipped', 'Open to full-time roles'],
     figureNote: 'Coimbatore, IN',
-    photo: 'photo.webp', // cut-out portrait, transparent background
+    photo: 'hero-cat.webp', // transparent background, centred in the panel (my portrait: 'photo.webp', [440, 583])
+    photoSize: [630, 689], // pixel width and height of that file
   },
   activityArt: 'activity.gif', // shown on the right of the Activity card
 

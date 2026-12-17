@@ -4,7 +4,7 @@
   assets/*/activity.svg is rebuilt nightly by .github/workflows/activity.yml
 -->
 
-<a href="https://manoj-kumar-kee1905.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/hero.svg?v=63d59724"/><img src="assets/dark/hero.svg?v=25459f9d" width="100%" alt="Manoj Kumar, full-stack developer in Coimbatore. I build full-stack web apps, Next.js + Supabase products, clean, fast interfaces."/></picture></a>
+<a href="https://manoj-kumar-kee1905.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/hero.svg?v=3ceb3932"/><img src="assets/dark/hero.svg?v=45c6ac13" width="100%" alt="Manoj Kumar, full-stack developer in Coimbatore. I build full-stack web apps, Next.js + Supabase products, clean, fast interfaces."/></picture></a>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/highlights.svg?v=7e6124bb"/><img src="assets/dark/highlights.svg?v=8eb24393" width="100%" alt="Aviontive (Web dev intern · 2026) · 10+ (Projects shipped) · B.Sc IT (Bharathiar University · 2026) · CCNA (Networking)"/></picture>
 

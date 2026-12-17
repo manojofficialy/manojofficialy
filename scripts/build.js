@@ -112,7 +112,7 @@ function hero(t) {
   for (let gx = fx + 34; gx < fx + fw; gx += 34) grid += `M${gx} ${fy}V${fy + fh}`;
   for (let gy = fy + 34; gy < fy + fh; gy += 34) grid += `M${fx} ${gy}H${fx + fw}`;
   photoCache ??= fs.readFileSync(path.join(__dirname, H0.photo)).toString('base64');
-  const ph = 310, pw = Math.round(ph * 440 / 583), px = cx - pw / 2, py = fy + fh - ph, gy = py + ph * 0.34;
+  const ph = 270, pw = Math.round(ph * H0.photoSize[0] / H0.photoSize[1]), px = cx - pw / 2, py = fy + fh - ph, gy = py + ph * 0.34;
   const fig = `
   <defs>
     <clipPath id="box"><rect x="${fx}" y="${fy}" width="${fw}" height="${fh}"/></clipPath>
@@ -127,7 +127,7 @@ function hero(t) {
     <image href="data:image/webp;base64,${photoCache}" x="${px}" y="${py}" width="${pw}" height="${ph}" mask="url(#fade)" preserveAspectRatio="xMidYMax meet"/>
   </g>
   <path d="M${fx + 8} ${fy + 22}V${fy + 8}H${fx + 22}M${fx + fw - 22} ${fy + 8}H${fx + fw - 8}V${fy + 22}M${fx + 8} ${fy + fh - 22}V${fy + fh - 8}H${fx + 22}M${fx + fw - 22} ${fy + fh - 8}H${fx + fw - 8}V${fy + fh - 22}" stroke="${t.muted}" stroke-width="1.2" fill="none"/>
-  <text class="mo" x="${fx + fw - 14}" y="${fy + fh - 16}" font-size="10.5" letter-spacing="1.6" fill="${t.muted}" text-anchor="end">${esc(H0.figureNote.toUpperCase())}</text>`;
+  <text class="mo" x="${fx + 14}" y="${fy + fh - 16}" font-size="10" letter-spacing="1" fill="${t.muted}">${esc(H0.figureNote.toUpperCase())}</text>`;
 
   const foot = H0.footer.map(s => esc(s.toUpperCase())).join(`<tspan fill="${t.dim}">  |  </tspan>`);
   const body = `${card(t, W, H, 16)}
