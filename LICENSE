@@ -28,5 +28,6 @@ Technology icons in scripts/icons.json come from Simple Icons
 (https://simpleicons.org) and are released under CC0 1.0. Brand names and
 logos belong to their respective owners.
 
-The animated cat in scripts/activity.gif is not my work and is not covered by
+The cats in scripts/activity.gif and scripts/hero-cat.webp (also embedded in
+the SVG files in assets/) are not my work and are not covered by
 the copyright statement above.
