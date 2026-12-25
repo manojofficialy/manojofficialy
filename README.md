@@ -45,7 +45,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/headers/activity.svg?v=a338de5b"/><img src="assets/dark/headers/activity.svg?v=700803e8" width="100%" alt="05 Activity"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/activity.svg?v=24c561f7"/><img src="assets/dark/activity.svg?v=b9ff8985" width="100%" alt="Contribution stats: contributions, active days and streaks for the last year"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/activity.svg?v=4ab7214b"/><img src="assets/dark/activity.svg?v=84c381cb" width="100%" alt="Contribution stats: contributions, active days and streaks for the last year"/></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manojofficialy/manojofficialy/output/github-snake.svg"/><img src="https://raw.githubusercontent.com/manojofficialy/manojofficialy/output/github-snake-dark.svg" width="100%" alt="A snake eating my contribution graph"/></picture>
 
