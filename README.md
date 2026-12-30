@@ -33,7 +33,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/headers/about.svg?v=f3a124b2"/><img src="assets/dark/headers/about.svg?v=c47529d0" width="100%" alt="03 About"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/terminal.svg?v=6148fb69"/><img src="assets/dark/terminal.svg?v=e210a4e0" width="100%" alt="Manoj Kumar  ·  B.Sc IT, Bharathiar University '26  ·  Coimbatore. Focus: full-stack (react, next.js, supabase, tailwind), backend &amp; data (python, flask, node.js, mongodb), deploy &amp; cloud (linux, docker, coolify, azure). Path: diploma in EEE (89%) → B.Sc IT (78%) → web dev intern @ aviontive."/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/terminal.svg?v=633b9c21"/><img src="assets/dark/terminal.svg?v=8c1174bf" width="100%" alt="Manoj Kumar  ·  B.Sc IT, Bharathiar University '26  ·  Coimbatore. Focus: full-stack (react, next.js, supabase, tailwind), backend &amp; data (python, flask, node.js, mongodb), deploy &amp; cloud (linux, docker, coolify, azure). Path: diploma in EEE (89%) → B.Sc IT (CGPA 6.31) → web dev intern @ aviontive."/></picture>
 
 <br/><br/>
 
@@ -45,7 +45,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/headers/activity.svg?v=a338de5b"/><img src="assets/dark/headers/activity.svg?v=700803e8" width="100%" alt="05 Activity"/></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/activity.svg?v=2897a5f5"/><img src="assets/dark/activity.svg?v=61371167" width="100%" alt="Contribution stats: contributions, active days and streaks for the last year"/></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/light/activity.svg?v=f81be640"/><img src="assets/dark/activity.svg?v=226e1a03" width="100%" alt="Contribution stats: contributions, active days and streaks for the last year"/></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manojofficialy/manojofficialy/output/github-snake.svg"/><img src="https://raw.githubusercontent.com/manojofficialy/manojofficialy/output/github-snake-dark.svg" width="100%" alt="A snake eating my contribution graph"/></picture>
 
