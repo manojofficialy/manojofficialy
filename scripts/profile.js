@@ -149,7 +149,7 @@ module.exports = {
       ['backend & data', 'python, flask, node.js, mongodb'],
       ['deploy & cloud', 'linux, docker, coolify, azure'],
     ],
-    path: 'diploma in EEE (89%) → B.Sc IT (78%) → web dev intern @ aviontive',
+    path: 'diploma in EEE (89%) → B.Sc IT (CGPA 6.31) → web dev intern @ aviontive',
   },
 
   // icon keys come from scripts/icons.json
